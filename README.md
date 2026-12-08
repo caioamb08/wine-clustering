@@ -81,4 +81,75 @@ Nesta segunda abordagem, os algoritmos foram aplicados utilizando todos os 13 at
 
 O objetivo foi observar o comportamento dos modelos considerando a totalidade das variáveis disponíveis, sem a redução de dimensionalidade.
 
-Quando necessário, os resultados foram projetados nos componentes
+Quando necessário, os resultados foram projetados nos componentes principais para facilitar a visualização. Essa projeção não significa que o algoritmo tenha sido treinado utilizando apenas os componentes do PCA.
+
+## Avaliação dos modelos
+
+Para comparar os resultados, foram utilizadas três métricas de avaliação:
+
+- **Silhouette Score:** avalia a proximidade entre as amostras de um mesmo cluster e a separação em relação aos demais grupos. Quanto maior, melhor.
+- **Davies-Bouldin Index:** avalia a semelhança entre os clusters. Quanto menor, melhor.
+- **Calinski-Harabasz Index:** analisa a separação entre os grupos em relação à dispersão interna. Quanto maior, melhor.
+
+Também foram observados:
+
+- Quantidade de clusters identificados.
+- Quantidade de amostras classificadas como ruído.
+- Percentual de ruído em relação ao total de amostras.
+
+Nas avaliações de DBSCAN e HDBSCAN, as amostras classificadas como ruído foram consideradas separadamente, sendo excluídas do cálculo das métricas de qualidade dos clusters.
+
+## Resultados e conclusões
+
+Ao longo do projeto, foram analisadas as diferenças entre os algoritmos, considerando a quantidade de grupos formados, a identificação de ruídos e os resultados das métricas de avaliação.
+
+A comparação entre PCA e os 13 atributos originais permitiu observar como a representação dos dados influencia a formação dos agrupamentos e o desempenho dos algoritmos.
+
+Os resultados demonstram que cada algoritmo apresenta características próprias e que a escolha de uma técnica depende da estrutura dos dados e do objetivo da análise.
+
+As conclusões individuais de cada algoritmo, as comparações quantitativas, os gráficos e a análise final estão documentados no notebook.
+
+## Como executar o projeto
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/caioamb08/wine-clustering.git
+```
+
+Entre na pasta:
+
+```bash
+cd wine-clustering
+```
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+Abra o Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Execute o arquivo `wine-clustering.ipynb`.
+
+## Estrutura do repositório
+
+```text
+wine-clustering/
+│
+├── wine-clustering.ipynb
+├── wine.csv
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## Objetivo do aprendizado
+
+Este projeto foi desenvolvido para aprofundar conhecimentos em Machine Learning não supervisionado, explorando diferentes técnicas de agrupamento, redução de dimensionalidade, visualização de dados e avaliação de modelos.
+Este projeto foi desenvolvido para aprofundar conhecimentos em Machine Learning não supervisionado, explorando diferentes técnicas de agrupamento, redução de dimensionalidade, visualização de dados e avaliação de modelos.
