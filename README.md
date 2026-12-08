@@ -152,4 +152,3 @@ wine-clustering/
 ## Objetivo do aprendizado
 
 Este projeto foi desenvolvido para aprofundar conhecimentos em Machine Learning não supervisionado, explorando diferentes técnicas de agrupamento, redução de dimensionalidade, visualização de dados e avaliação de modelos.
-Este projeto foi desenvolvido para aprofundar conhecimentos em Machine Learning não supervisionado, explorando diferentes técnicas de agrupamento, redução de dimensionalidade, visualização de dados e avaliação de modelos.
