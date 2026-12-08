@@ -143,7 +143,7 @@ Execute o arquivo `wine-clustering.ipynb`.
 wine-clustering/
 │
 ├── wine-clustering.ipynb
-├── wine.csv
+├── wine-clustering.csv
 ├── requirements.txt
 ├── .gitignore
 └── README.md
